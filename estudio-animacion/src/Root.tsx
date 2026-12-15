@@ -48,6 +48,7 @@ import {FosaFicha} from './episodes/fosa-marianas/components/Ficha';
 import {TiburonFicha} from './episodes/tiburon-blanco/components/Ficha';
 import {HormigasFicha} from './episodes/batalla-hormigas/components/Ficha';
 import {BallenaPremium, BALLENA_FPS, BALLENA_FRAMES} from './episodes/ballena-azul-premium/Documentary';
+import {BallenaThumb} from './episodes/ballena-azul-premium/Thumbnail';
 import {Battle01, Battle01Episode, battleAudio, BattleProps} from './episodes/batalla-orca-tiburon/Battle01';
 import {TiburonPreview} from './episodes/tiburon-blanco/components/Preview';
 import {TiburonDocumentary, TIB_AUDIO, TibDocProps} from './episodes/tiburon-blanco/Documentary';
@@ -300,6 +301,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="FosaPreview" component={FosaPreview} durationInFrames={18000} fps={30} width={1920} height={1080} />
     <Composition id="FosaFicha" component={FosaFicha} durationInFrames={300} fps={30} width={1920} height={1080} />
     <Composition id="EP-Hormigas" component={HormigasDocumentary as React.FC<HormigasDocProps>} durationInFrames={5400} fps={30} width={1080} height={1920} defaultProps={{quality: 'final', showSubtitles: true, audio: HORMIGAS_AUDIO} as HormigasDocProps} />
+    <Composition id="BallenaThumb" component={BallenaThumb} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="EP-BallenaPremium" component={BallenaPremium} durationInFrames={BALLENA_FRAMES} fps={BALLENA_FPS} width={1080} height={1920} />
     <Composition id="HormigasPreview" component={HormigasPreview as React.FC<{n: number}>} durationInFrames={5400} fps={30} width={1080} height={1920} defaultProps={{n: 0}} />
     <Composition id="EP-Narval" component={NarvalDocumentary as React.FC<NarvalDocProps>} durationInFrames={5400} fps={30} width={1080} height={1920} defaultProps={{quality: 'final', showSubtitles: true, audio: NARVAL_AUDIO} as NarvalDocProps} />
