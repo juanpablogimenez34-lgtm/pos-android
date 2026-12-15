@@ -16,6 +16,26 @@ const fmt = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).p
 
 type Status = {kind: 'info' | 'error'; text: string} | null;
 
+/** Guarda un archivo generado: en claude.ai con la capacidad `downloads`; fuera, con un enlace normal. */
+async function saveFile(filename: string, data: Blob): Promise<string> {
+  const c = (window as any).claude;
+  const dl = c?.use ? await c.use('downloads').catch(() => null) : null;
+  if (dl) {
+    try {
+      await dl.save({filename, data});
+      return `Guardado: ${filename}`;
+    } catch (e: any) {
+      if (e?.code === 'declined') return 'Descarga cancelada.';
+      return `No se pudo guardar (${e?.code || 'error'}): ${e?.message || ''}`;
+    }
+  }
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(data);
+  a.download = filename;
+  a.click();
+  return `Descargando ${filename}`;
+}
+
 function parseWords(raw: unknown): Word[] {
   const arr = Array.isArray(raw) ? raw : (raw as {words?: unknown})?.words;
   if (!Array.isArray(arr) || !arr.length) throw new Error('El JSON no contiene una lista "words".');
@@ -46,7 +66,7 @@ const App: React.FC = () => {
   const [detail, setDetail] = useState(1);
   const [fps, setFps] = useState(0);
   const [status, setStatus] = useState<Status>(null);
-  const [rec, setRec] = useState<{on: boolean; url?: string; mime?: string; size?: number}>({on: false});
+  const [rec, setRec] = useState<{on: boolean; blob?: Blob; mime?: string; size?: number}>({on: false});
   const recRef = useRef<{mr: MediaRecorder; canvas: HTMLCanvasElement; busy: boolean} | null>(null);
   const [subs, setSubs] = useState(true);
 
@@ -249,7 +269,7 @@ const App: React.FC = () => {
     mr.ondataavailable = (e) => e.data.size && chunks.push(e.data);
     mr.onstop = () => {
       const blob = new Blob(chunks, {type: mime.split(';')[0]});
-      setRec({on: false, url: URL.createObjectURL(blob), mime: mime.split(';')[0], size: blob.size});
+      setRec({on: false, blob, mime: mime.split(';')[0], size: blob.size});
     };
     setDetail(1);
     recRef.current = {mr, canvas, busy: false};
@@ -290,10 +310,7 @@ const App: React.FC = () => {
   };
   const exportJson = () => {
     const data = {source: wordsSrc + (offset ? ` · desplazamiento manual ${offset.toFixed(2)} s` : ''), words: words.map((w) => ({text: w.text, start: +(w.start + offset).toFixed(3), end: +(w.end + offset).toFixed(3)}))};
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], {type: 'application/json'}));
-    a.download = 'tiempos-palabras.json';
-    a.click();
+    saveFile('tiempos-palabras.json', new Blob([JSON.stringify(data, null, 1)], {type: 'application/json'})).then((m) => setStatus({kind: 'info', text: m}));
   };
   const fullscreen = async () => {
     try {
@@ -387,10 +404,10 @@ const App: React.FC = () => {
         <p className="note">Graba la imagen (sin controles) y la mezcla de audio en tiempo real. El formato es WebM en Chrome y Firefox; no es MP4.</p>
         <div className="row">
           {!rec.on ? <button id="b-rec" onClick={startRec}>Grabar video</button> : <button id="b-stop" onClick={stopRec}>Detener</button>}
-          {rec.url && (
-            <a className="dl" href={rec.url} download={`dentro-de-la-ballena-azul.${rec.mime?.includes('mp4') ? 'mp4' : 'webm'}`}>
+          {rec.blob && (
+            <button id="b-dl" onClick={() => saveFile(`dentro-de-la-ballena-azul.${rec.mime?.includes('mp4') ? 'mp4' : 'webm'}`, rec.blob!).then((m) => setStatus({kind: 'info', text: m}))}>
               Descargar {rec.mime?.includes('mp4') ? 'MP4' : 'WebM'} ({((rec.size || 0) / 1e6).toFixed(1)} MB)
-            </a>
+            </button>
           )}
         </div>
         <p className="perf">
