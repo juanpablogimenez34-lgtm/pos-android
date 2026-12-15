@@ -68,5 +68,5 @@ const html = `<title>Dentro de la ballena azul</title>
 `;
 fs.writeFileSync(path.join(outDir, 'index.html'), html);
 fs.copyFileSync(path.join(root, 'public/audio/ballena-premium/roque.mp3'), path.join(outDir, 'roque.mp3'));
-fs.copyFileSync(path.join(root, 'public/audio/ballena-premium/fx.m4a'), path.join(outDir, 'fx.m4a'));
+fs.copyFileSync(path.join(root, 'public/audio/ballena-premium/fx.m4a'), path.join(outDir, 'fx.mp4'));
 console.log('✔', path.relative(root, outDir), `index.html ${(html.length / 1e3).toFixed(0)} KB`);

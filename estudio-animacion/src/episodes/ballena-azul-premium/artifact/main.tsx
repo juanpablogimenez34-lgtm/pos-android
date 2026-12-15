@@ -74,11 +74,11 @@ const App: React.FC = () => {
     master.connect(dest);
     ctx.current = {ac, voice, fx, dest, analyser};
     try {
-      const r = await fetch('fx.m4a');
+      const r = await fetch('fx.mp4');
       if (!r.ok) throw new Error(String(r.status));
       ctx.current.buf = await ac.decodeAudioData(await r.arrayBuffer());
     } catch (e) {
-      setStatus({kind: 'error', text: 'No se pudo cargar la pista de efectos y música (fx.m4a). La voz sigue funcionando.'});
+      setStatus({kind: 'error', text: 'No se pudo cargar la pista de efectos y música (fx.mp4). La voz sigue funcionando.'});
     }
     return ctx.current;
   }, []);
