@@ -239,7 +239,7 @@ function s3(t: number) {
         </g>
       )}
       <T x={540} y={y0 - 50} size={42} text="ÁREA = 9 CASILLAS" fill={C.cyan} k={clamp((t - K.casillas) / 0.3)} ls={2} />
-      <Pop t={t} at={K.poreso + 0.4} x={540} y={1470}>
+      <Pop t={t} at={K.poreso + 0.4} x={540} y={1360}>
         <Card w={620} h={220} color={C.green} />
         <Radical x={-230} y={-70} h={130} w={80} color={C.green} />
         <T x={-70} y={40} size={110} text="9" anchor="start" stroke={0.05} />
@@ -395,11 +395,11 @@ function s8(t: number) {
       </Pop>
       {/* 24 y 26: el 26 se tacha, el 24 gana */}
       <g opacity={clamp((t - K.entonces) / 0.3)}>
-        <g transform={`translate(${f1(lerp(360, 540, ease(clamp((t - K.answer) / 0.5))))} 1260) scale(${f1(win ? 1 + 0.35 * ease(clamp((t - K.answer) / 0.5)) : 1)})`}>
+        <g transform={`translate(${f1(lerp(360, 540, ease(clamp((t - K.answer) / 0.5))))} 1130) scale(${f1(win ? 1 + 0.35 * ease(clamp((t - K.answer) / 0.5)) : 1)})`}>
           <Card w={300} h={200} color={win ? C.green : C.yellow} />
           <T x={0} y={40} size={120} text="24" fill={win ? C.green : C.yellow} stroke={0.05} />
         </g>
-        <g opacity={win ? 1 - clamp((t - K.answer) / 0.4) : 1} transform="translate(720 1260)">
+        <g opacity={win ? 1 - clamp((t - K.answer) / 0.4) : 1} transform="translate(720 1130)">
           <Card w={300} h={200} color={C.yellow} />
           <T x={0} y={40} size={120} text="26" fill={C.yellow} stroke={0.05} />
           <path d="M-120,-80 L120,80" stroke={C.pink} strokeWidth={16} strokeLinecap="round" pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - clamp((t - K.entonces - 0.3) / 0.4)} />
@@ -407,8 +407,8 @@ function s8(t: number) {
       </g>
       {win && (
         <g>
-          <Radical x={250} y={1500} h={120} w={170} color={C.green} k={clamp((t - K.answer - 0.2) / 0.4)} />
-          <T x={420} y={1600} size={96} text="576 = 24" anchor="start" fill={C.chalk} k={clamp((t - K.answer - 0.3) / 0.3)} stroke={0.06} />
+          <Radical x={250} y={1380} h={120} w={170} color={C.green} k={clamp((t - K.answer - 0.2) / 0.4)} />
+          <T x={420} y={1480} size={96} text="576 = 24" anchor="start" fill={C.chalk} k={clamp((t - K.answer - 0.3) / 0.3)} stroke={0.06} />
         </g>
       )}
     </g>
@@ -470,12 +470,12 @@ function s10(t: number) {
         <T x={0} y={170} size={62} text="50" fill={C.yellow} stroke={0.06} />
         <T x={60} y={240} size={30} text="¡muy cerca de 49!" anchor="start" fill={C.dim} w={800} stroke={0.08} />
       </Pop>
-      <Pop t={t} at={K.aprox} x={540} y={1420}>
+      <Pop t={t} at={K.aprox} x={540} y={1330}>
         <Card w={720} h={220} color={C.green} />
         <Radical x={-310} y={-70} h={120} w={120} color={C.green} />
         <T x={-170} y={36} size={96} text="50 ≈ 7,07" anchor="start" stroke={0.05} />
       </Pop>
-      <T y={1600} size={32} text="comprobación: 7,07 × 7,07 = 49,98" fill={C.dim} k={clamp((t - K.aprox - 0.6) / 0.4)} w={800} stroke={0.08} />
+      <T y={1520} size={32} text="comprobación: 7,07 × 7,07 = 49,98" fill={C.dim} k={clamp((t - K.aprox - 0.6) / 0.4)} w={800} stroke={0.08} />
     </g>
   );
 }
