@@ -1,0 +1,886 @@
+{
+"source": "faster-whisper medium sobre roque.mp3 (ElevenLabs, voz Roque) sin modificar; números hablados mostrados en cifras, con los tiempos medidos del primer y último vocablo",
+"audio": "roque.mp3",
+"duration": 82.52,
+"status": "measured",
+"words": [
+{
+"text": "¿Puedes",
+"start": 0.0,
+"end": 0.42
+},
+{
+"text": "calcular",
+"start": 0.42,
+"end": 0.9
+},
+{
+"text": "la",
+"start": 0.9,
+"end": 1.14
+},
+{
+"text": "raíz",
+"start": 1.14,
+"end": 1.4
+},
+{
+"text": "cuadrada",
+"start": 1.4,
+"end": 1.8
+},
+{
+"text": "de",
+"start": 1.8,
+"end": 2.1
+},
+{
+"text": "576",
+"start": 2.1,
+"end": 3.48
+},
+{
+"text": "sin",
+"start": 3.48,
+"end": 3.8
+},
+{
+"text": "calculadora?",
+"start": 3.8,
+"end": 4.36
+},
+{
+"text": "Hoy",
+"start": 4.84,
+"end": 5.16
+},
+{
+"text": "aprenderás",
+"start": 5.16,
+"end": 5.92
+},
+{
+"text": "cómo.",
+"start": 5.92,
+"end": 6.28
+},
+{
+"text": "La",
+"start": 6.86,
+"end": 7.02
+},
+{
+"text": "raíz",
+"start": 7.02,
+"end": 7.32
+},
+{
+"text": "cuadrada",
+"start": 7.32,
+"end": 7.72
+},
+{
+"text": "de",
+"start": 7.72,
+"end": 7.9
+},
+{
+"text": "un",
+"start": 7.9,
+"end": 8.08
+},
+{
+"text": "número",
+"start": 8.08,
+"end": 8.4
+},
+{
+"text": "es",
+"start": 8.4,
+"end": 8.78
+},
+{
+"text": "otro",
+"start": 8.78,
+"end": 8.98
+},
+{
+"text": "número",
+"start": 8.98,
+"end": 9.32
+},
+{
+"text": "que,",
+"start": 9.32,
+"end": 9.72
+},
+{
+"text": "multiplicado",
+"start": 9.98,
+"end": 10.42
+},
+{
+"text": "por",
+"start": 10.42,
+"end": 10.66
+},
+{
+"text": "sí",
+"start": 10.66,
+"end": 10.82
+},
+{
+"text": "mismo,",
+"start": 10.82,
+"end": 11.16
+},
+{
+"text": "da",
+"start": 11.32,
+"end": 11.54
+},
+{
+"text": "el",
+"start": 11.54,
+"end": 11.76
+},
+{
+"text": "primero.",
+"start": 11.76,
+"end": 12.14
+},
+{
+"text": "Imagina",
+"start": 12.78,
+"end": 13.14
+},
+{
+"text": "un",
+"start": 13.14,
+"end": 13.3
+},
+{
+"text": "cuadrado",
+"start": 13.3,
+"end": 13.7
+},
+{
+"text": "con",
+"start": 13.7,
+"end": 13.94
+},
+{
+"text": "9",
+"start": 13.94,
+"end": 14.24,
+"spoken": "nueve"
+},
+{
+"text": "casillas.",
+"start": 14.24,
+"end": 14.8
+},
+{
+"text": "Su",
+"start": 15.24,
+"end": 15.38
+},
+{
+"text": "lado",
+"start": 15.38,
+"end": 15.72
+},
+{
+"text": "mide",
+"start": 15.72,
+"end": 16.06
+},
+{
+"text": "3.",
+"start": 16.06,
+"end": 16.44,
+"spoken": "tres."
+},
+{
+"text": "Por",
+"start": 16.8,
+"end": 17.04
+},
+{
+"text": "eso,",
+"start": 17.04,
+"end": 17.3
+},
+{
+"text": "la",
+"start": 17.62,
+"end": 17.78
+},
+{
+"text": "raíz",
+"start": 17.78,
+"end": 18.02
+},
+{
+"text": "cuadrada",
+"start": 18.02,
+"end": 18.44
+},
+{
+"text": "de",
+"start": 18.44,
+"end": 18.64
+},
+{
+"text": "9",
+"start": 18.64,
+"end": 19.04,
+"spoken": "nueve"
+},
+{
+"text": "es",
+"start": 19.04,
+"end": 19.44
+},
+{
+"text": "3.",
+"start": 19.44,
+"end": 19.76,
+"spoken": "tres."
+},
+{
+"text": "Memoriza",
+"start": 20.32,
+"end": 20.78
+},
+{
+"text": "los",
+"start": 20.78,
+"end": 21.04
+},
+{
+"text": "cuadrados",
+"start": 21.04,
+"end": 21.46
+},
+{
+"text": "perfectos.",
+"start": 21.46,
+"end": 22.26
+},
+{
+"text": "1,",
+"start": 22.26,
+"end": 23.04,
+"spoken": "Uno,"
+},
+{
+"text": "4,",
+"start": 23.28,
+"end": 23.84,
+"spoken": "cuatro,"
+},
+{
+"text": "9,",
+"start": 24.14,
+"end": 24.66,
+"spoken": "nueve,"
+},
+{
+"text": "16,",
+"start": 24.98,
+"end": 25.62,
+"spoken": "dieciséis,"
+},
+{
+"text": "25,",
+"start": 25.92,
+"end": 26.84,
+"spoken": "veinticinco,"
+},
+{
+"text": "36,",
+"start": 27.08,
+"end": 27.88,
+"spoken": "treinta y seis,"
+},
+{
+"text": "49,",
+"start": 28.24,
+"end": 29.2,
+"spoken": "cuarenta y nueve,"
+},
+{
+"text": "64,",
+"start": 29.44,
+"end": 30.36,
+"spoken": "sesenta y cuatro,"
+},
+{
+"text": "81",
+"start": 30.6,
+"end": 31.4,
+"spoken": "ochenta y uno"
+},
+{
+"text": "y",
+"start": 31.4,
+"end": 31.74
+},
+{
+"text": "100.",
+"start": 31.74,
+"end": 32.12,
+"spoken": "cien."
+},
+{
+"text": "Ahora,",
+"start": 32.64,
+"end": 33.06
+},
+{
+"text": "el",
+"start": 33.3,
+"end": 33.54
+},
+{
+"text": "truco.",
+"start": 33.54,
+"end": 34.04
+},
+{
+"text": "Si",
+"start": 34.4,
+"end": 34.56
+},
+{
+"text": "el",
+"start": 34.56,
+"end": 34.72
+},
+{
+"text": "número",
+"start": 34.72,
+"end": 34.9
+},
+{
+"text": "es",
+"start": 34.9,
+"end": 35.12
+},
+{
+"text": "un",
+"start": 35.12,
+"end": 35.32
+},
+{
+"text": "cuadrado",
+"start": 35.32,
+"end": 35.66
+},
+{
+"text": "perfecto,",
+"start": 35.66,
+"end": 36.42
+},
+{
+"text": "mira",
+"start": 36.64,
+"end": 36.72
+},
+{
+"text": "su",
+"start": 36.72,
+"end": 36.98
+},
+{
+"text": "última",
+"start": 36.98,
+"end": 37.34
+},
+{
+"text": "cifra.",
+"start": 37.34,
+"end": 38.06
+},
+{
+"text": "576",
+"start": 38.92,
+"end": 39.52
+},
+{
+"text": "termina",
+"start": 39.52,
+"end": 39.94
+},
+{
+"text": "en",
+"start": 39.94,
+"end": 40.16
+},
+{
+"text": "6",
+"start": 40.16,
+"end": 40.46,
+"spoken": "seis"
+},
+{
+"text": "y",
+"start": 40.46,
+"end": 40.9
+},
+{
+"text": "solo",
+"start": 40.9,
+"end": 41.2
+},
+{
+"text": "los",
+"start": 41.2,
+"end": 41.44
+},
+{
+"text": "números",
+"start": 41.44,
+"end": 41.7
+},
+{
+"text": "que",
+"start": 41.7,
+"end": 42.02
+},
+{
+"text": "terminan",
+"start": 42.02,
+"end": 42.36
+},
+{
+"text": "en",
+"start": 42.36,
+"end": 42.6
+},
+{
+"text": "4",
+"start": 42.6,
+"end": 42.86,
+"spoken": "cuatro"
+},
+{
+"text": "o",
+"start": 42.86,
+"end": 43.12
+},
+{
+"text": "en",
+"start": 43.12,
+"end": 43.36
+},
+{
+"text": "6",
+"start": 43.36,
+"end": 43.64,
+"spoken": "seis"
+},
+{
+"text": "dan",
+"start": 43.64,
+"end": 44.02
+},
+{
+"text": "un",
+"start": 44.02,
+"end": 44.26
+},
+{
+"text": "cuadrado",
+"start": 44.26,
+"end": 44.6
+},
+{
+"text": "que",
+"start": 44.6,
+"end": 44.9
+},
+{
+"text": "termina",
+"start": 44.9,
+"end": 45.18
+},
+{
+"text": "en",
+"start": 45.18,
+"end": 45.4
+},
+{
+"text": "6.",
+"start": 45.4,
+"end": 45.76,
+"spoken": "seis."
+},
+{
+"text": "Además,",
+"start": 45.76,
+"end": 46.68
+},
+{
+"text": "576",
+"start": 47.1,
+"end": 48.26
+},
+{
+"text": "está",
+"start": 48.26,
+"end": 48.58
+},
+{
+"text": "entre",
+"start": 48.58,
+"end": 49.02
+},
+{
+"text": "20",
+"start": 49.02,
+"end": 49.4
+},
+{
+"text": "al",
+"start": 49.4,
+"end": 49.6
+},
+{
+"text": "cuadrado,",
+"start": 49.6,
+"end": 50.08
+},
+{
+"text": "400,",
+"start": 50.24,
+"end": 51.08,
+"spoken": "cuatrocientos,"
+},
+{
+"text": "y",
+"start": 51.26,
+"end": 51.52
+},
+{
+"text": "30",
+"start": 51.52,
+"end": 51.84
+},
+{
+"text": "al",
+"start": 51.84,
+"end": 52.08
+},
+{
+"text": "cuadrado,",
+"start": 52.08,
+"end": 52.54
+},
+{
+"text": "900.",
+"start": 52.76,
+"end": 53.8,
+"spoken": "novecientos."
+},
+{
+"text": "Así",
+"start": 53.96,
+"end": 54.16
+},
+{
+"text": "que",
+"start": 54.16,
+"end": 54.34
+},
+{
+"text": "la",
+"start": 54.34,
+"end": 54.52
+},
+{
+"text": "raíz",
+"start": 54.52,
+"end": 54.9
+},
+{
+"text": "es",
+"start": 54.9,
+"end": 55.18
+},
+{
+"text": "24",
+"start": 55.18,
+"end": 56.0,
+"spoken": "veinticuatro"
+},
+{
+"text": "o",
+"start": 56.0,
+"end": 56.24
+},
+{
+"text": "26.",
+"start": 56.24,
+"end": 57.02,
+"spoken": "veintiséis."
+},
+{
+"text": "25",
+"start": 57.54,
+"end": 58.08,
+"spoken": "Veinticinco"
+},
+{
+"text": "al",
+"start": 58.08,
+"end": 58.26
+},
+{
+"text": "cuadrado",
+"start": 58.26,
+"end": 58.62
+},
+{
+"text": "es",
+"start": 58.62,
+"end": 58.98
+},
+{
+"text": "625,",
+"start": 58.98,
+"end": 60.26,
+"spoken": "seiscientos veinticinco,"
+},
+{
+"text": "un",
+"start": 60.5,
+"end": 60.72
+},
+{
+"text": "número",
+"start": 60.72,
+"end": 60.98
+},
+{
+"text": "mayor.",
+"start": 60.98,
+"end": 61.38
+},
+{
+"text": "Entonces,",
+"start": 61.8,
+"end": 62.3
+},
+{
+"text": "la",
+"start": 62.5,
+"end": 62.68
+},
+{
+"text": "respuesta",
+"start": 62.68,
+"end": 63.02
+},
+{
+"text": "es",
+"start": 63.02,
+"end": 63.28
+},
+{
+"text": "la",
+"start": 63.28,
+"end": 63.4
+},
+{
+"text": "menor,",
+"start": 63.4,
+"end": 63.68
+},
+{
+"text": "24.",
+"start": 64.08,
+"end": 64.96,
+"spoken": "veinticuatro."
+},
+{
+"text": "Compruébalo.",
+"start": 65.46,
+"end": 66.14
+},
+{
+"text": "24",
+"start": 66.32,
+"end": 66.96,
+"spoken": "Veinticuatro"
+},
+{
+"text": "por",
+"start": 66.96,
+"end": 67.1
+},
+{
+"text": "24,",
+"start": 67.1,
+"end": 67.86,
+"spoken": "veinticuatro,"
+},
+{
+"text": "576.",
+"start": 68.14,
+"end": 69.44,
+"spoken": "quinientos setenta y seis."
+},
+{
+"text": "¿Y",
+"start": 70.02,
+"end": 70.2
+},
+{
+"text": "si",
+"start": 70.2,
+"end": 70.38
+},
+{
+"text": "no",
+"start": 70.38,
+"end": 70.48
+},
+{
+"text": "es",
+"start": 70.48,
+"end": 70.64
+},
+{
+"text": "un",
+"start": 70.64,
+"end": 70.86
+},
+{
+"text": "cuadrado",
+"start": 70.86,
+"end": 71.2
+},
+{
+"text": "perfecto?",
+"start": 71.2,
+"end": 71.8
+},
+{
+"text": "La",
+"start": 71.8,
+"end": 72.48
+},
+{
+"text": "raíz",
+"start": 72.48,
+"end": 72.8
+},
+{
+"text": "de",
+"start": 72.8,
+"end": 72.96
+},
+{
+"text": "50",
+"start": 72.96,
+"end": 73.46,
+"spoken": "cincuenta"
+},
+{
+"text": "está",
+"start": 73.46,
+"end": 73.7
+},
+{
+"text": "entre",
+"start": 73.7,
+"end": 74.04
+},
+{
+"text": "7",
+"start": 74.04,
+"end": 74.42,
+"spoken": "siete"
+},
+{
+"text": "y",
+"start": 74.42,
+"end": 74.72
+},
+{
+"text": "8,",
+"start": 74.72,
+"end": 75.28,
+"spoken": "ocho,"
+},
+{
+"text": "muy",
+"start": 75.4,
+"end": 75.56
+},
+{
+"text": "cerca",
+"start": 75.56,
+"end": 75.84
+},
+{
+"text": "de",
+"start": 75.84,
+"end": 76.06
+},
+{
+"text": "7,",
+"start": 76.06,
+"end": 76.36,
+"spoken": "siete,"
+},
+{
+"text": "aproximadamente",
+"start": 76.98,
+"end": 77.5
+},
+{
+"text": "7,07.",
+"start": 77.5,
+"end": 79.08,
+"spoken": "siete coma cero siete."
+},
+{
+"text": "Síguenos",
+"start": 79.72,
+"end": 80.1
+},
+{
+"text": "para",
+"start": 80.1,
+"end": 80.4
+},
+{
+"text": "aprender",
+"start": 80.4,
+"end": 80.8
+},
+{
+"text": "más",
+"start": 80.8,
+"end": 81.14
+},
+{
+"text": "trucos",
+"start": 81.14,
+"end": 81.52
+},
+{
+"text": "de",
+"start": 81.52,
+"end": 81.76
+},
+{
+"text": "matemáticas.",
+"start": 81.76,
+"end": 82.22
+}
+]
+}
