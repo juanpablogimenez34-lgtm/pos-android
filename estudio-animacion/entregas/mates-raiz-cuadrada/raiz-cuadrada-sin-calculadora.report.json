@@ -1,0 +1,53 @@
+{
+  "composition": "Mates-RaizCuadrada",
+  "quality": "final",
+  "scale": 1,
+  "crf": "20",
+  "concurrency": 4,
+  "segmentSeconds": 30,
+  "segments": [
+    {
+      "start": 0,
+      "end": 899,
+      "secs": 53.4,
+      "peakMB": 3106
+    },
+    {
+      "start": 900,
+      "end": 1799,
+      "secs": 50.8,
+      "peakMB": 3127
+    },
+    {
+      "start": 1800,
+      "end": 2475,
+      "secs": 38.8,
+      "peakMB": 3123
+    }
+  ],
+  "startedAt": "2026-12-18T18:56:24.137Z",
+  "audio": {
+    "secs": 29.2,
+    "peakMB": 2074
+  },
+  "loudness": {
+    "inputLUFS": -19.72,
+    "inputTruePeak": -2.69,
+    "targetLUFS": -14
+  },
+  "wallSecondsThisRun": 183.5,
+  "totalSeconds": 172.2,
+  "peakRssMB": 3127,
+  "output": {
+    "file": "entregas/mates-raiz-cuadrada/raiz-cuadrada-sin-calculadora.mp4",
+    "sizeMB": 21.07,
+    "width": 1080,
+    "height": 1920,
+    "fps": "30/1",
+    "videoFrames": 2476,
+    "durationSec": 82.538667,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "framesOk": true
+}

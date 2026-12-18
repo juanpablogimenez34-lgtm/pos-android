@@ -1,0 +1,53 @@
+{
+  "composition": "EP-BallenaPremium",
+  "quality": "final",
+  "scale": 1,
+  "crf": "20",
+  "concurrency": 4,
+  "segmentSeconds": 20,
+  "segments": [
+    {
+      "start": 0,
+      "end": 599,
+      "secs": 114.5,
+      "peakMB": 4530
+    },
+    {
+      "start": 600,
+      "end": 1199,
+      "secs": 110.4,
+      "peakMB": 4181
+    },
+    {
+      "start": 1200,
+      "end": 1724,
+      "secs": 113.8,
+      "peakMB": 4389
+    }
+  ],
+  "startedAt": "2026-12-15T20:23:50.489Z",
+  "audio": {
+    "secs": 82.1,
+    "peakMB": 3430
+  },
+  "loudness": {
+    "inputLUFS": -21.19,
+    "inputTruePeak": -4.36,
+    "targetLUFS": -14
+  },
+  "wallSecondsThisRun": 430.9,
+  "totalSeconds": 420.8,
+  "peakRssMB": 4530,
+  "output": {
+    "file": "entregas/ballena-azul-premium/dentro-de-la-ballena-azul.mp4",
+    "sizeMB": 28.79,
+    "width": 1080,
+    "height": 1920,
+    "fps": "30/1",
+    "videoFrames": 1725,
+    "durationSec": 57.5,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "framesOk": true
+}

@@ -1,0 +1,41 @@
+{
+  "composition": "Gracias200",
+  "quality": "final",
+  "scale": 1,
+  "crf": "20",
+  "concurrency": 4,
+  "segmentSeconds": 30,
+  "segments": [
+    {
+      "start": 0,
+      "end": 718,
+      "secs": 156.1,
+      "peakMB": 4140
+    }
+  ],
+  "startedAt": "2026-12-18T14:53:13.792Z",
+  "audio": {
+    "secs": 39.8,
+    "peakMB": 2738
+  },
+  "loudness": {
+    "inputLUFS": -15.51,
+    "inputTruePeak": -0.42,
+    "targetLUFS": -14
+  },
+  "wallSecondsThisRun": 201.2,
+  "totalSeconds": 195.9,
+  "peakRssMB": 4140,
+  "output": {
+    "file": "entregas/gracias-200/gracias-200-suscriptores.mp4",
+    "sizeMB": 10.09,
+    "width": 1080,
+    "height": 1920,
+    "fps": "30/1",
+    "videoFrames": 719,
+    "durationSec": 23.966667,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "framesOk": true
+}

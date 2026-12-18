@@ -1,0 +1,60 @@
+{
+ "source": "Voz de Roque (ElevenLabs, sin modificar) colocada a 0,6 s; tiempos por palabra de ElevenLabs agrupados en frases",
+ "duration": 23.96,
+ "lines": [
+  {
+   "id": "n200",
+   "text": "¡Ya somos doscientos!",
+   "start": 0.6,
+   "end": 2.32
+  },
+  {
+   "id": "gracias",
+   "text": "¡Gracias por acompañarnos",
+   "start": 2.52,
+   "end": 3.8
+  },
+  {
+   "id": "descubrir",
+   "text": "a descubrir los secretos de la naturaleza!",
+   "start": 3.84,
+   "end": 6.2
+  },
+  {
+   "id": "cada",
+   "text": "Cada documental lo hacemos pensando en ti.",
+   "start": 6.44,
+   "end": 8.68
+  },
+  {
+   "id": "meta",
+   "text": "Ahora vamos por un nuevo objetivo: ¡mil suscriptores!",
+   "start": 9.08,
+   "end": 12.88
+  },
+  {
+   "id": "sub",
+   "text": "Si te gusta lo que hacemos, suscríbete,",
+   "start": 13.08,
+   "end": 15.32
+  },
+  {
+   "id": "comparte",
+   "text": "compártelo con un amigo y activa la campanita.",
+   "start": 15.44,
+   "end": 18.08
+  },
+  {
+   "id": "juntos",
+   "text": "¡Juntos llegamos a mil!",
+   "start": 18.28,
+   "end": 19.72
+  },
+  {
+   "id": "nosvemos",
+   "text": "Nos vemos en el próximo documental.",
+   "start": 20.12,
+   "end": 22.36
+  }
+ ]
+}
