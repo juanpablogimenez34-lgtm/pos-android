@@ -73,7 +73,7 @@ const GoalBar: React.FC<{t: number; k: number; y: number}> = ({t, k, y}) => {
 /** Botón de suscripción con el clic medido (sub.start + 0,9 s). */
 const SubscribeButton: React.FC<{t: number; k: number; y: number}> = ({t, k, y}) => {
   if (k < 0.01) return null;
-  const click = T.sub.start + 0.9;
+  const click = T.sub.end - 0.6; // sobre «suscríbete» (tiempos medidos)
   const press = Math.exp(-Math.pow((t - click) / 0.08, 2));
   const done = t >= click;
   const s = 1 - press * 0.08;
@@ -104,7 +104,7 @@ const SubscribeButton: React.FC<{t: number; k: number; y: number}> = ({t, k, y})
 /** Campanita que suena en el instante medido (fin de «campanita»). */
 const Bell: React.FC<{t: number; k: number; x: number; y: number}> = ({t, k, x, y}) => {
   if (k < 0.01) return null;
-  const ring = T.comparte.end - 0.9;
+  const ring = T.comparte.end - 0.7; // sobre «campanita»
   const u = t - ring;
   const swing = u > 0 ? Math.sin(u * 28) * 22 * Math.exp(-u * 2.5) : 0;
   return (
@@ -210,7 +210,7 @@ export const GraciasFrame: React.FC<{t: number}> = ({t}) => {
   const barK = win(t, T.meta.start - 0.25, T.sub.start - 0.1, 0.3) + win(t, T.juntos.start - 0.25, T.nosvemos.start, 0.3);
   const btnK = win(t, T.sub.start - 0.2, T.juntos.start - 0.2, 0.3);
   const shareK = win(t, T.comparte.start, T.juntos.start - 0.2, 0.3);
-  const bellK = win(t, T.comparte.start + 1.2, T.juntos.start - 0.2, 0.3);
+  const bellK = win(t, T.comparte.start + 0.9, T.juntos.start - 0.2, 0.3);
   const endK = clamp((t - T.nosvemos.start + 0.2) / 0.4);
   return (
     <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>
@@ -286,7 +286,7 @@ export const Gracias200: React.FC = () => {
   return (
     <AbsoluteFill style={{background: '#000'}}>
       <GraciasFrame t={frame / fps} />
-      <Audio src={staticFile('audio/gracias-200/narracion.m4a')} volume={1} />
+      <Audio src={staticFile('audio/gracias-200/narracion-roque.m4a')} volume={1} />
       <Audio src={staticFile('audio/gracias-200/banda.m4a')} volume={0.6} />
     </AbsoluteFill>
   );

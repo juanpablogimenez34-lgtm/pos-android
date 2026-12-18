@@ -55,8 +55,34 @@ def trim(x, thr=0.01):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--voice', required=True)
+    ap.add_argument('--voice', help='modelo Piper .onnx (locución sintética)')
+    ap.add_argument('--roque', help='MP3 de Roque (ElevenLabs) que se usa SIN modificar')
+    ap.add_argument('--words', help='JSON con los tiempos por palabra de ese MP3')
     args = ap.parse_args()
+    if args.roque:
+        x, sr = sf.read(args.roque)
+        if x.ndim > 1:
+            x = x.mean(axis=1)
+        if sr != SR:
+            n = int(len(x) * SR / sr)
+            x = np.interp(np.linspace(0, len(x) - 1, n), np.arange(len(x)), x)
+        words = json.load(open(args.words))['words']
+        timing, i = [], 0
+        for lid, text, _ in LINES:
+            k = len(text.split())
+            ws = words[i:i + k]
+            i += k
+            timing.append({'id': lid, 'text': ' '.join(w['text'] for w in ws), 'start': round(START + ws[0]['start'], 3), 'end': round(START + ws[-1]['end'], 3)})
+        assert i == len(words), (i, len(words))
+        dur = round(max(timing[-1]['end'], START + len(x) / SR) + TAIL, 3)
+        N = int(dur * SR)
+        voice = np.zeros(N)
+        S.place(voice, x, START)
+        json.dump({'source': 'Voz de Roque (ElevenLabs, sin modificar) colocada a 0,6 s; tiempos por palabra de ElevenLabs agrupados en frases', 'duration': dur, 'lines': timing},
+                  open(TIMING, 'w'), ensure_ascii=False, indent=1)
+        S.save('narracion-roque.m4a', voice, -1.0)
+        score(timing, dur)
+        return
     clips = []
     with tempfile.TemporaryDirectory() as tmp:
         for i, (lid, text, gap) in enumerate(LINES):
@@ -83,6 +109,11 @@ def main():
     json.dump({'source': 'Piper es_MX-claude-high; inicio y fin de cada frase MEDIDOS sobre el audio sintetizado', 'duration': dur, 'lines': timing},
               open(TIMING, 'w'), ensure_ascii=False, indent=1)
     S.save('narracion.m4a', voice, -1.0)
+    score(timing, dur)
+
+
+def score(timing, dur):
+    N = int(dur * SR)
     T = {s['id']: s for s in timing}
 
     # ------------------------------------------------ banda original (mayor, luminosa)
@@ -152,8 +183,8 @@ def main():
     # clic del botón «suscribirse» y campanita
     n = int(0.05 * SR)
     ts = np.arange(n) / SR
-    addf((S.hp(rng.standard_normal(n), 2000) * 0.5 + np.sin(2 * np.pi * 1800 * ts)) * np.exp(-ts * 120) * 0.5, T['sub']['start'] + 0.9)
-    bell_t = T['comparte']['end'] - 0.9
+    addf((S.hp(rng.standard_normal(n), 2000) * 0.5 + np.sin(2 * np.pi * 1800 * ts)) * np.exp(-ts * 120) * 0.5, T['sub']['end'] - 0.6)
+    bell_t = T['comparte']['end'] - 0.7
     n = int(1.8 * SR)
     ts = np.arange(n) / SR
     bell = sum(a * np.sin(2 * np.pi * f * ts) * np.exp(-ts * d) for f, a, d in ((1568, 1, 2.2), (2350, 0.5, 3), (3920, 0.3, 4.5), (4700, 0.15, 6)))
