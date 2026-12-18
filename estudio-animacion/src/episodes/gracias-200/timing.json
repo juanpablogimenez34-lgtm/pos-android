@@ -1,0 +1,60 @@
+{
+ "source": "Piper es_MX-claude-high; inicio y fin de cada frase MEDIDOS sobre el audio sintetizado",
+ "duration": 25.929,
+ "lines": [
+  {
+   "id": "n200",
+   "text": "¡Ya somos doscientos!",
+   "start": 0.6,
+   "end": 1.928
+  },
+  {
+   "id": "gracias",
+   "text": "¡Gracias por acompañarnos",
+   "start": 2.378,
+   "end": 3.907
+  },
+  {
+   "id": "descubrir",
+   "text": "a descubrir los secretos de la naturaleza!",
+   "start": 4.027,
+   "end": 6.354
+  },
+  {
+   "id": "cada",
+   "text": "Cada documental lo hacemos pensando en ti.",
+   "start": 6.754,
+   "end": 9.579
+  },
+  {
+   "id": "meta",
+   "text": "Ahora vamos por un nuevo objetivo: ¡mil suscriptores!",
+   "start": 10.129,
+   "end": 13.327
+  },
+  {
+   "id": "sub",
+   "text": "Si te gusta lo que hacemos, suscríbete,",
+   "start": 13.777,
+   "end": 16.181
+  },
+  {
+   "id": "comparte",
+   "text": "compártelo con un amigo y activa la campanita.",
+   "start": 16.331,
+   "end": 19.944
+  },
+  {
+   "id": "juntos",
+   "text": "¡Juntos llegamos a mil!",
+   "start": 20.444,
+   "end": 21.984
+  },
+  {
+   "id": "nosvemos",
+   "text": "Nos vemos en el próximo documental.",
+   "start": 22.334,
+   "end": 24.329
+  }
+ ]
+}
